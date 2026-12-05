@@ -9,8 +9,15 @@
   {
     "id": "2",
     "ad": "Uçak Oyunu",
-    "aciklama": "Çakma flappy bird",
-    "versiyon": "2.5.1",
+    "açıklama": "Flappy Plane",
+    "versiyon": "2.3.2",
+    "apk": "https://raw.githubusercontent.com/emir151011-ship-it/TEKNO-Play/main/apk/FlappyCopter.apk"
+  },
+  {
+    "id": "3",
+    "ad": "dino exam",
+    "açıklama": "Soruları bilerek dinozoru yaşat",
+    "versiyon": "2.3.7",
     "apk": "https://raw.githubusercontent.com/emir151011-ship-it/TEKNO-Play/main/apk/FlappyCopter.apk"
   }
 ]
